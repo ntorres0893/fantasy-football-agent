@@ -96,6 +96,23 @@
 - 4for4: Lamb and Pickens are locks; Flournoy a flex given byes and DAL's
   high implied total; Javonte Williams a must-start.
 
+### Update 2026-11-29 (Sunday — Week 12 Sunday weather and late notes)
+- **Weather (the wettest and windiest Sunday of the season):**
+  - **NO @ CIN, 1pm:** rain (83-100%), wind 12-15 mph, gusts above 20 late.
+    Lean to the under.
+  - **SEA @ SF, 4:25pm:** 17 mph wind, gusts to 33. WeatherQB projects about
+    8% fewer receiving points.
+  - **LV @ CLE, SNF:** near-certain rain, gusts of 28-30 mph. Worst of the
+    week.
+  - **Low impact:** NYJ @ MIA (dry), TEN @ JAX, BAL @ HOU (retractable
+    roof), ATL @ MIN (dome).
+- **LAC @ NE:** Herbert out, so DJ Uiagalelei makes his first start. Njoku is
+  a game-time decision.
+- **Tee Higgins (Q, hamstring), Noah Fant (Q), Tez Johnson (Q, illness).**
+- **MIN:** Kyler Murray is active as Cousins' backup.
+- **Harrison Jr. (HOU, hamstring)** is a concern. **Boutte (hip)** is also hurting.
+- Metcalf's Black Friday line still hasn't turned up in search.
+
 ### Update 2026-11-28 (Saturday — Black Friday result, final Week 12 designations)
 - **PIT 27, DEN 5** (first 27-5 final in NFL history). Two defensive TDs:
   Ramsey pick-six, Watt fumble return. Bo Nix had 3 turnovers. Rudolph went
