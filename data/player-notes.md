@@ -96,6 +96,27 @@
 - 4for4: Lamb and Pickens are locks; Flournoy a flex given byes and DAL's
   high implied total; Javonte Williams a must-start.
 
+### Update 2026-11-30 (Monday — Week 12 Sunday results)
+- **HOU 26, BAL 23 (OT).** **Marks: 7 carries, 13 yards; 4 catches on 7
+  targets, 35 yards** (about 8.8 PPR). The split with Montgomery is real, and
+  his receiving role is what kept him startable. Stroud threw for 346 yards.
+  Will Anderson Jr. (eye) went to the hospital.
+- **MIN 28, ATL 14.** **Bijan: 27 carries, 151 yards, 1 TD; 2 catches,
+  32 yards** (183 scrimmage yards, so he gets Yahoo's 150-yard rushing bonus
+  tier if it applies). **The Vikings DEF forced second-half turnovers** and
+  turned two into fourth-quarter TDs. Pitts's line was not found. Mason/Jones
+  scored late for MIN.
+- **NYJ 23, MIA 12.** Gordon's full line was not found. MIA is 1-10.
+- **JAX beat TEN.** Tuten and Parker Washington were out. **Brenton Strange
+  left with a concussion** (Fantasy Index; one source). **Chris Rodriguez Jr.
+  scored 3 goal-line TDs (21.8 points) as the lead back.** He's a top add.
+- **CIN beat NO.** Tee Higgins was out (hamstring), Chase scored 2.5 points,
+  and Burrow has a sore ankle.
+- **Puka Nacua (LAR): reported OUT for the season** (Yahoo fantasy update).
+  Verify.
+- **Colston Loveland (CHI): knee, week-to-week. Mack Hollins (NE): ankle.**
+- **MNF tonight: CAR @ TB, 8:15pm** (McMillan, Coker, Bucs D/ST).
+
 ### Update 2026-11-29 (Sunday — Week 12 Sunday weather and late notes)
 - **Weather (the wettest and windiest Sunday of the season):**
   - **NO @ CIN, 1pm:** rain (83-100%), wind 12-15 mph, gusts above 20 late.
