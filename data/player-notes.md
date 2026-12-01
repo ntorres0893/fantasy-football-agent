@@ -96,6 +96,25 @@
 - 4for4: Lamb and Pickens are locks; Flournoy a flex given byes and DAL's
   high implied total; Javonte Williams a must-start.
 
+### Update 2026-12-01 (Tuesday — MNF result, Week 13 byes and waivers)
+- **MNF: CAR 38, TB 20.** **McMillan: 6 catches on 6 targets, 77 yards,
+  plus a fumble that CAR recovered.** **Coker: 6 catches, 162 yards, 1 TD.**
+  Hubbard: 25 carries, 198 yards, 3 TDs. Young threw for 304 yards and 2 TDs.
+  Irving had 15 carries for 144 yards and 2 TDs. The Bucs D/ST allowed 38.
+- **Brenton Strange: in the concussion protocol.** His Week 13 status (vs CHI)
+  is unresolved. Nate Boerkircher would be JAX's top TE.
+- **WEEK 13 BYES: BAL, IND, LV, NYJ.** Affects Henry, Justice Hill, Bowers,
+  Hall, Geno Smith and Cooper Jr. Games are Thu 12/3, Sun 12/6 and Mon 12/7.
+- **Week 13 waiver consensus:**
+  - QB: Joe Milton (PHI, @ ARI), Cam Ward (TEN vs WAS)
+  - RB: Will Shipley (PHI lead back if Barkley sits), Samaje Perine (CIN),
+    Justice Hill (BAL; on bye this week), Sampson, Kaleb Johnson
+  - WR: Josh Cameron (JAX), Konata Mumpfield (LAR; Nacua reportedly out
+    for the year), Malachi Fields (NYG)
+  - TE: Sam Roush
+  - D/ST: Eagles
+- **Barkley, Purdy and Skattebo** have injury clouds going into Week 13.
+
 ### Update 2026-11-30 (Monday — Week 12 Sunday results)
 - **HOU 26, BAL 23 (OT).** **Marks: 7 carries, 13 yards; 4 catches on 7
   targets, 35 yards** (about 8.8 PPR). The split with Montgomery is real, and
