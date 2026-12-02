@@ -96,6 +96,20 @@
 - 4for4: Lamb and Pickens are locks; Flournoy a flex given byes and DAL's
   high implied total; Javonte Williams a must-start.
 
+### Update 2026-12-02 (Wednesday — Week 13 early-week status)
+- **TNF Week 13: KC @ LAR, Thu 12/3, 8:15pm** (SoFi, Prime). Mahomes
+  (Chatt) locks Thursday. KC is on the road on a Thursday for the second
+  straight week.
+- **Josh Jacobs (finger): expected to RETURN Week 13 @ NO** (Rapoport). He
+  must get through Thursday's padded practice; LaFleur is noncommittal.
+  FantasyPros model: 65% to play. Fallbacks: Kaleb Johnson, Lloyd, Brooks.
+- **Barkley (neck/shoulder stinger): FantasyPros model gives him 35% to
+  play** @ ARI. Shipley played 82.5% of snaps (10 carries, 46 yards) after
+  Barkley left Thanksgiving. Shipley is projected for 15-20 touches if
+  Barkley sits.
+- Search results on Golden's injury status were all from 2025, so they were
+  ignored. There's no current Golden injury news.
+
 ### Update 2026-12-01 (Tuesday — MNF result, Week 13 byes and waivers)
 - **MNF: CAR 38, TB 20.** **McMillan: 6 catches on 6 targets, 77 yards,
   plus a fumble that CAR recovered.** **Coker: 6 catches, 162 yards, 1 TD.**
