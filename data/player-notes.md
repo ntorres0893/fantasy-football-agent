@@ -96,6 +96,23 @@
 - 4for4: Lamb and Pickens are locks; Flournoy a flex given byes and DAL's
   high implied total; Javonte Williams a must-start.
 
+### Update 2026-12-03 (Thursday — TNF day, Wednesday practice reports)
+- **TNF KC @ LAR tonight, 8:15pm.**
+  - **Mahomes: no designation** (knee and right elbow listed; full practice).
+  - **KC ruled out RG Trey Smith and RT Jaylon Moore** (ankles), so two
+    O-line starters are out and sack risk goes up.
+  - **Kenneth Walker III returns** (groin) after missing 3 games, which means
+    less forced passing than last week.
+  - Kelce and Rice are expected to play.
+  - **LAR:** C Coleman Shelton is out. Stafford and **Higbee** have no
+    designation.
+- **Barkley (neck): LIMITED Wednesday.** It's his third stinger of the season
+  and second in two weeks. He's uncertain @ ARI.
+- **Jacobs (finger): LIMITED Wednesday.** Thursday's padded practice is the
+  test.
+- **Strange (concussion): DNP Wednesday.** He has to clear every step of the
+  protocol to play.
+
 ### Update 2026-12-02 (Wednesday — Week 13 early-week status)
 - **TNF Week 13: KC @ LAR, Thu 12/3, 8:15pm** (SoFi, Prime). Mahomes
   (Chatt) locks Thursday. KC is on the road on a Thursday for the second
