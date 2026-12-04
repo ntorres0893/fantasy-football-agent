@@ -96,6 +96,19 @@
 - 4for4: Lamb and Pickens are locks; Flournoy a flex given byes and DAL's
   high implied total; Javonte Williams a must-start.
 
+### Update 2026-12-04 (Friday — TNF result, Thursday practices)
+- **TNF: KC 17, LAR 10.** **Mahomes: 28-43, 315 yards, 0 pass TD, 2 INT**
+  (one bootleg run sealed it). Walker III scored the winning 5-yard TD run, and
+  Kelce caught the 2-point conversion. **Stafford went 14-22 for only 126
+  yards and 1 TD**, so LAR pass-catchers (Higbee) were near-zero.
+- **Jacobs (finger): LIMITED again Thursday.** Accounts conflict: one says
+  he "cleared the big test," but Jacobs himself said "I'm not 100 percent...
+  truly going to be a game-time decision." Gripping the ball is the hurdle,
+  and he may wear a modified glove. **Game-time decision @ NO.**
+- **Barkley (neck): LIMITED Wed and Thu.** FantasyPros puts him at 72% to play
+  (questionable). If he plays, Philadelphia may manage his workload. Shipley
+  and Bigsby were also limited.
+
 ### Update 2026-12-03 (Thursday — TNF day, Wednesday practice reports)
 - **TNF KC @ LAR tonight, 8:15pm.**
   - **Mahomes: no designation** (knee and right elbow listed; full practice).
