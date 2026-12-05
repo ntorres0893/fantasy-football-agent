@@ -96,6 +96,23 @@
 - 4for4: Lamb and Pickens are locks; Flournoy a flex given byes and DAL's
   high implied total; Javonte Williams a must-start.
 
+### Update 2026-12-05 (Saturday — Week 13 final designations)
+- **GB @ NO (Sun 1pm; inactives ~11:30am):**
+  - **Jacobs (finger): QUESTIONABLE**, limited all week. Rapoport says he's
+    expected to play. Risk of reduced snaps, especially on passing downs.
+    Kaleb Johnson is next up.
+  - **Golden (ankle): QUESTIONABLE.** Hurt late on Thanksgiving Eve and
+    limited all week, but LaFleur isn't concerned and Yahoo expects him to
+    play.
+  - **Watson (concussion): Q.** Ten Packers are questionable in all.
+  - **NO: Tyler Shough is OUT,** so Spencer Rattler starts.
+- **Barkley: OFF the injury report** (full practice Friday). **ARI starts
+  third-string QB Kedon Slovis** (Beck is out, and Bam Knight is out too),
+  which should give PHI a run-heavy game script. Goedert is OUT and
+  DeVonta Smith is Q.
+- **Metcalf: available** for PIT vs HOU, so **Marks faces PIT** this week.
+- Maye (NE) is OUT again. Skattebo (NYG) and Deebo Samuel (SF) are OUT.
+
 ### Update 2026-12-04 (Friday — TNF result, Thursday practices)
 - **TNF: KC 17, LAR 10.** **Mahomes: 28-43, 315 yards, 0 pass TD, 2 INT**
   (one bootleg run sealed it). Walker III scored the winning 5-yard TD run, and
