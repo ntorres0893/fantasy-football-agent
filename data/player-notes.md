@@ -96,6 +96,22 @@
 - 4for4: Lamb and Pickens are locks; Flournoy a flex given byes and DAL's
   high implied total; Javonte Williams a must-start.
 
+### Update 2026-12-06 (Sunday — Week 13 gameday weather and last checks)
+- **Weather:**
+  - **HOU @ PIT, SNF:** rain 82-88%, gusts to about 31 mph. Downgrade
+    Metcalf; Marks is in this game too.
+  - **MIA @ DEN, 4:05pm:** light snow, 2-3 inches possible before kickoff,
+    light wind. Fine for Gordon; RBs gain a little.
+  - **CIN @ CLE, 1pm:** rain near-certain, strong wind.
+  - **WAS @ TEN, 1pm:** flood watch and storms.
+  - **JAX @ CHI, 1pm:** rain, gusts to 20 mph.
+  - **No concerns:** GB @ NO (dome), PHI @ ARI (roof), LAC @ TB, SF @ NYG,
+    BUF @ NE, DAL @ SEA.
+- **Jacobs:** expected to play with a protective glove; one model says 79%.
+  No Saturday update was found.
+- **Watson (GB)** reportedly cleared the concussion protocol, which means
+  slightly fewer targets for Golden.
+
 ### Update 2026-12-05 (Saturday — Week 13 final designations)
 - **GB @ NO (Sun 1pm; inactives ~11:30am):**
   - **Jacobs (finger): QUESTIONABLE**, limited all week. Rapoport says he's
