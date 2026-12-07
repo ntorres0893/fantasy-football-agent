@@ -96,6 +96,27 @@
 - 4for4: Lamb and Pickens are locks; Flournoy a flex given byes and DAL's
   high implied total; Javonte Williams a must-start.
 
+### Update 2026-12-07 (Monday — Week 13 Sunday results)
+- **GB 33, NO 20.** **Golden: 6 catches on 9 targets, 136 yards, 1 TD**
+  (about 25.6 PPR; he passed 1,000 yards for the season). He briefly left
+  in Q4 (ankle) but returned. **Jacobs: 18 carries, 69 yards**, so he played
+  through the finger. Watson had 4 catches, 103 yards, 1 TD. Love threw 3 TDs.
+- **ARI 39, PHI 38.** **Barkley: 13 carries, 100 yards, 2 TDs** (his first
+  100-yard game this season). He had 1 carry in the final 14 minutes, and
+  Sirianni was asked about the low carry count. Milton went 15-28 for 155
+  yards with 2 TDs and 2 INTs.
+- **PIT 13, HOU 10 (SNF, rain).** **Metcalf: 4 catches, 59 yards** (about
+  9.9 PPR). An INT came on a deep shot to Metcalf at the 1. Rudolph threw for
+  286 yards. **Marks: 10 carries, 45 yards** (one box score says 5 for 28;
+  conflicting).
+- **DEN 41, MIA 10.** **Gordon: 7 carries, 32 yards; 2 catches, 4 yards.**
+  **Took an ankle hit in Q1** and returned. Monitor it. MIA is 1-10.
+- **DET 20, ATL 12.** **Bijan: 15 carries, 18 yards; 6 catches on 11
+  targets, 74 yards.** DET held ATL to 28 rushing yards. **Pitts: 3 catches,
+  including a 37-yarder.** Penix was out, so Dalton started.
+- Vikings DEF Week 13 result not found.
+- **MNF tonight: DAL @ SEA, 8:15pm.**
+
 ### Update 2026-12-06 (Sunday — Week 13 gameday weather and last checks)
 - **Weather:**
   - **HOU @ PIT, SNF:** rain 82-88%, gusts to about 31 mph. Downgrade
