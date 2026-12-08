@@ -96,6 +96,26 @@
 - 4for4: Lamb and Pickens are locks; Flournoy a flex given byes and DAL's
   high implied total; Javonte Williams a must-start.
 
+### Update 2026-12-08 (Tuesday — Week 14 setup)
+- **Week 14 schedule:**
+  - **TNF: MIN @ NE, Thu 12/10, 8:15pm.** The Vikings DEF faces NE, whose
+    QB Maye has been out with a fibula injury.
+  - **MNF: PIT @ JAX, Mon 12/14.** Metcalf plays.
+  - **Byes: ARI, DAL.**
+  - Many leagues treat Week 14 as the **final regular-season week**.
+- **Ollie Gordon (ankle): day-to-day, "sore"** (Hafley). He didn't play the
+  2nd half of Week 13 and is questionable vs CHI. If he sits, Jaylen Wright
+  and Kaytron Allen split the backfield.
+- **Week 14 waiver consensus:**
+  - QB: Cam Ward (TEN vs DET), Shedeur Sanders (CLE)
+  - RB: Audric Estime (NO), Ameer Abdullah (JAX, if Tuten sits), Justice
+    Hill, Sampson, Sione Vaki
+  - WR: Pat Bryant (DEN; Yahoo's #1 add), Devaughn Vele (NO), Keenan Allen
+    (LAC)
+  - TE: Darren Waller, Cade Otton, David Njoku
+- The DAL @ SEA MNF result wasn't found; none of our players are known to
+  be in that game.
+
 ### Update 2026-12-07 (Monday — Week 13 Sunday results)
 - **GB 33, NO 20.** **Golden: 6 catches on 9 targets, 136 yards, 1 TD**
   (about 25.6 PPR; he passed 1,000 yards for the season). He briefly left
