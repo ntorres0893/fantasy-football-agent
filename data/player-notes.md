@@ -96,6 +96,23 @@
 - 4for4: Lamb and Pickens are locks; Flournoy a flex given byes and DAL's
   high implied total; Javonte Williams a must-start.
 
+### Update 2026-12-09 (Wednesday — TNF prep, early Week 14 injuries)
+- **TNF MIN @ NE (Thu 8:15pm, Prime):**
+  - MIN is a 5.5-point favorite.
+  - **Maye: DNP**, fractured right fibula, likely season-ending (Schefter),
+    though he's still on the 53-man roster.
+  - **Tommy DeVito starts** and was ADDED to the report with a chest
+    injury.
+  - **MIN: OLB Andrew Van Ginkel is OUT for the season** (shoulder
+    surgery). That costs the pass rush, a small ding to the Vikings DEF.
+  - CB Isaiah Rodgers (DNP) is unlikely to play. Addison and Cashman were
+    limited.
+- **Michael Penix (ATL): OUT Week 14,** so Dalton starts again (Bijan,
+  Pitts).
+- **Ollie Gordon (ankle)** is on the Week 14 injury lists. No practice
+  details yet.
+- **Jahmyr Gibbs: low ankle sprain. Jayden Daniels:** MRI clean.
+
 ### Update 2026-12-08 (Tuesday — Week 14 setup)
 - **Week 14 schedule:**
   - **TNF: MIN @ NE, Thu 12/10, 8:15pm.** The Vikings DEF faces NE, whose
