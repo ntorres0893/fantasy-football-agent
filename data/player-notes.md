@@ -96,6 +96,16 @@
 - 4for4: Lamb and Pickens are locks; Flournoy a flex given byes and DAL's
   high implied total; Javonte Williams a must-start.
 
+### Update 2026-12-10 (Thursday — TNF day)
+- **TNF MIN @ NE tonight 8:15pm:** **DeVito has NO designation** (chest; full
+  practice Tue and Wed). Maye is the only Patriot out; Barmore and Davis are
+  expected back. **MIN ruled out Van Ginkel, Isaiah Rodgers and Myles Price;
+  Cashman is questionable.**
+- **Ollie Gordon (ankle): DNP Wednesday.** Day-to-day; Hafley left the door
+  open for Sunday vs CHI. Jaylen Wright is next up.
+- No Week 14 practice news found on Barkley, Golden, Jacobs or Bijan
+  (they're not on any reports surfaced).
+
 ### Update 2026-12-09 (Wednesday — TNF prep, early Week 14 injuries)
 - **TNF MIN @ NE (Thu 8:15pm, Prime):**
   - MIN is a 5.5-point favorite.
