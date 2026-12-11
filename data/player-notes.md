@@ -96,6 +96,14 @@
 - 4for4: Lamb and Pickens are locks; Flournoy a flex given byes and DAL's
   high implied total; Javonte Williams a must-start.
 
+### Update 2026-12-11 (Friday — TNF result)
+- **TNF: MIN 10, NE 9.** **The Vikings DEF allowed 9 points and no TDs (193
+  total yards), with 2 INTs (Demmings and a game-sealing pick by rookie
+  Jacob Thomas) and 3 sacks.** DeVito went 16-33 for 163 yards, 0 TD, 2 INT.
+  Jordan Mason scored the only TD. MIN is 10-3.
+- **Gordon (ankle):** no Thursday practice report found. He was DNP
+  Wednesday. Friday's designation is the call.
+
 ### Update 2026-12-10 (Thursday — TNF day)
 - **TNF MIN @ NE tonight 8:15pm:** **DeVito has NO designation** (chest; full
   practice Tue and Wed). Maye is the only Patriot out; Barmore and Davis are
