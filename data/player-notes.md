@@ -96,6 +96,18 @@
 - 4for4: Lamb and Pickens are locks; Flournoy a flex given byes and DAL's
   high implied total; Javonte Williams a must-start.
 
+### Update 2026-12-12 (Saturday — Week 14 final designations)
+- **Ollie Gordon (ankle): DOUBTFUL vs CHI.** He didn't practice all week.
+  Jaylen Wright and Kaytron Allen would split the backfield.
+- **GB vs BUF:** GB ruled out Skyy Moore and Collin Oliver; BUF ruled out
+  Greg Rousseau. Golden and Jacobs weren't listed in the reports found.
+  **Love and Shakir (Yahoo) play in the same game.**
+- **HOU vs WAS: Houston ruled out BOTH starting tackles,** a Marks
+  downgrade. Tank Dell is Q. Daniels (WAS) has no designation.
+- **Quinshon Judkins (CLE): OUT** (concussion), so Dylan Sampson leads the
+  backfield (waiver option if needed).
+- Loveland (CHI): out. Gibbs (DET): Q. Hendrickson (BAL): out.
+
 ### Update 2026-12-11 (Friday — TNF result)
 - **TNF: MIN 10, NE 9.** **The Vikings DEF allowed 9 points and no TDs (193
   total yards), with 2 INTs (Demmings and a game-sealing pick by rookie
