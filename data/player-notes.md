@@ -96,6 +96,13 @@
 - 4for4: Lamb and Pickens are locks; Flournoy a flex given byes and DAL's
   high implied total; Javonte Williams a must-start.
 
+### Update 2026-12-13 (Sunday — Week 14 gameday)
+- **BUF @ GB is Sunday Night Football** (Lambeau). Forecast: cold (high 20s
+  to low 30s), wind 6-8 mph with gusts of 14-18, about 1-2% snow chance. Low
+  fantasy impact. Golden, Jacobs, Love and Shakir all play SNF.
+- The Saturday injury trackers found mixed old-season items, so they were
+  ignored. Nothing new and verified on our players.
+
 ### Update 2026-12-12 (Saturday — Week 14 final designations)
 - **Ollie Gordon (ankle): DOUBTFUL vs CHI.** He didn't practice all week.
   Jaylen Wright and Kaytron Allen would split the backfield.
