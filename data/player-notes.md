@@ -96,6 +96,24 @@
 - 4for4: Lamb and Pickens are locks; Flournoy a flex given byes and DAL's
   high implied total; Javonte Williams a must-start.
 
+### Update 2026-12-14 (Monday — Week 14 Sunday results)
+- **SNF: BUF 40, GB 37** (BUF erased a 30-13 deficit; Allen had 5 total TDs).
+  - **Golden: 4 catches, 94 yards, 2 TDs** (about 21.4 PPR).
+  - **Love: 25-35, 282 yards, 3 TDs.**
+  - **Jacobs: 19 carries, 76 yards, 1 TD.**
+  - **Shakir: 9 catches, 68 yards, 1 TD.** DJ Moore had 7 catches, 98
+    yards, 1 TD.
+- **IND 27, PHI 0. Barkley: about 10 carries for 43 yards, 1 catch for 8
+  yards** (single box score). A dud.
+- **WAS 22, HOU 19 (OT).** **Marks: 13 carries, 40 yards; 3 catches on 5
+  targets, 15 yards.** Montgomery was out (foot), but **Jawhar Jordan took 15
+  touches**, so it was still a split.
+- **CLE 27, ATL 13.** **Bijan: 8 carries, 31 yards; 3 catches, 23 yards; 1
+  receiving TD late.** Pitts: 4 catches on 7 targets, 28 yards. ATL is
+  eliminated (3-10). Raheim Sanders ran 24 times for 107 yards for CLE, and
+  Shedeur Sanders started 16-for-16.
+- **MNF tonight: PIT @ JAX** (Metcalf).
+
 ### Update 2026-12-13 (Sunday — Week 14 gameday)
 - **BUF @ GB is Sunday Night Football** (Lambeau). Forecast: cold (high 20s
   to low 30s), wind 6-8 mph with gusts of 14-18, about 1-2% snow chance. Low
