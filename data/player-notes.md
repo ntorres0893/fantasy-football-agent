@@ -98,7 +98,7 @@
 
 ### Update 2026-12-14 (Monday — Week 14 Sunday results)
 - **SNF: BUF 40, GB 37** (BUF erased a 30-13 deficit; Allen had 5 total TDs).
-  - **Golden: 4 catches, 94 yards, 2 TDs** (about 21.4 PPR).
+  - **Golden: 4 catches, 94 yards, 2 TDs** (about 25.4 PPR).
   - **Love: 25-35, 282 yards, 3 TDs.**
   - **Jacobs: 19 carries, 76 yards, 1 TD.**
   - **Shakir: 9 catches, 68 yards, 1 TD.** DJ Moore had 7 catches, 98
