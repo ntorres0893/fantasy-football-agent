@@ -96,6 +96,24 @@
 - 4for4: Lamb and Pickens are locks; Flournoy a flex given byes and DAL's
   high implied total; Javonte Williams a must-start.
 
+### Update 2026-12-15 (Tuesday — MNF result, Week 15 / playoff week 1 setup)
+- **MNF: JAX 27, PIT 9.** **Metcalf: 3 catches on 6 targets, 91 yards**
+  (54-yard long; about 12.1 PPR). He scuffled with Travis Hunter and yelled
+  at Rudolph on the sideline. Rudolph was picked off by Hunter. PIT is 8-5.
+- **Week 15 schedule** (first fantasy playoff week in many leagues):
+  - **Thu:** SF vs LAC, 8:15pm
+  - **SATURDAY 12/19:** **SEA-PHI 5pm (Barkley)** and **CHI-BUF 8:20pm
+    (Shakir)**
+  - **MNF:** NE @ KC, 8:15pm (Mahomes)
+- **Week 15 waiver consensus:**
+  - QB: Anthony Richardson (IND vs TEN; about 57 rushing yards a game
+    lately)
+  - WR: Ted Hurst III (TB, with Godwin hurt), Pat Bryant (DEN @ LV),
+    Harrison Wallace III (ARI)
+  - RB: Raheim Sanders (CLE; 107 yards and 2 TDs, but a one-week role if
+    Judkins returns), Jaylen Wright (MIA)
+  - TE: Cade Otton
+
 ### Update 2026-12-14 (Monday — Week 14 Sunday results)
 - **SNF: BUF 40, GB 37** (BUF erased a 30-13 deficit; Allen had 5 total TDs).
   - **Golden: 4 catches, 94 yards, 2 TDs** (about 25.4 PPR).
