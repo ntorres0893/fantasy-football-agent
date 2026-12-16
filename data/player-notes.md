@@ -96,6 +96,15 @@
 - 4for4: Lamb and Pickens are locks; Flournoy a flex given byes and DAL's
   high implied total; Javonte Williams a must-start.
 
+### Update 2026-12-16 (Wednesday — Week 15 early injuries)
+- **🚨 Mahomes: LEFT HAMSTRING injury in Week 14.** He expects to play
+  Week 15 (MNF vs NE). Rapoport says "the belief is he could play
+  through it"; practice reports are crucial.
+- Tucker Kraft (GB TE): significant MCL tear, likely surgery.
+- Trevor Lawrence (JAX): concussion protocol, so Quinn Ewers may start.
+- Gibbs (DET): leaning toward playing.
+- No verified Week 15 news on Barkley, Jacobs, Golden or Bijan.
+
 ### Update 2026-12-15 (Tuesday — MNF result, Week 15 / playoff week 1 setup)
 - **MNF: JAX 27, PIT 9.** **Metcalf: 3 catches on 6 targets, 91 yards**
   (54-yard long; about 12.1 PPR). He scuffled with Travis Hunter and yelled
