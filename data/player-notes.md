@@ -96,6 +96,22 @@
 - 4for4: Lamb and Pickens are locks; Flournoy a flex given byes and DAL's
   high implied total; Javonte Williams a must-start.
 
+### Update 2026-12-17 (Thursday — Week 15 practice week)
+- **Mahomes (left hamstring):** hurt on a 4th-quarter scramble in the 30-20
+  loss @ CIN. It's the same leg as last year's ACL tear. He says he "kinda
+  pulled up" and might miss practice reps, but will play MNF vs NE (Mon
+  12/21). One roundup lists him as Questionable. **Thursday is KC's first
+  practice.**
+- **Ollie Gordon (ankle): DNP Wednesday again.** Uncertain for Week 15.
+  **MIA hosts/plays GB in Week 15**, a good matchup for Golden, Jacobs and
+  Love.
+- **BUF:** Rousseau and Gaines limited; TE Latu DNP. **CHI TE Loveland is
+  expected to miss Saturday's game.**
+- **PHI placed edge Jonathan Greenard on IR** (season-ending ankle
+  surgery).
+- Gibbs: limited. Lawrence: still in concussion protocol. TNF tonight is
+  SF vs LAC.
+
 ### Update 2026-12-16 (Wednesday — Week 15 early injuries)
 - **🚨 Mahomes: LEFT HAMSTRING injury in Week 14.** He expects to play
   Week 15 (MNF vs NE). Rapoport says "the belief is he could play
