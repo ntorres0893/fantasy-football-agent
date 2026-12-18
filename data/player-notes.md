@@ -96,6 +96,17 @@
 - 4for4: Lamb and Pickens are locks; Flournoy a flex given byes and DAL's
   high implied total; Javonte Williams a must-start.
 
+### Update 2026-12-18 (Friday — Week 15 Saturday-game finals)
+- **Mahomes: FULL practice Thursday** (hamstring/knee listed). CBS: "would
+  need a setback Friday or Saturday to be in real danger." Expect him to
+  play MNF vs NE.
+- **SEA @ PHI (Sat 5pm): Barkley is NOT on the final report.** RotoBaller
+  and Yahoo call it a **tough matchup** vs SEA's run D ("fade").
+  - PHI OUT: Goedert, Darius Cooper, Ringo, Woolen.
+  - SEA OUT: DeMarcus Lawrence, Pritchett, Okada. Charbonnet is Q.
+- **CHI @ BUF (Sat 8:20pm):** no Shakir injury news found. Keon Coleman is
+  listed Q.
+
 ### Update 2026-12-17 (Thursday — Week 15 practice week)
 - **Mahomes (left hamstring):** hurt on a 4th-quarter scramble in the 30-20
   loss @ CIN. It's the same leg as last year's ACL tear. He says he "kinda
