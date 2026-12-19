@@ -96,6 +96,21 @@
 - 4for4: Lamb and Pickens are locks; Flournoy a flex given byes and DAL's
   high implied total; Javonte Williams a must-start.
 
+### Update 2026-12-19 (Saturday — Week 15 finals)
+- **Mahomes: FULL practice Friday too** (knee/hamstring listed). Reid says
+  he's "doing fine" and "will be good." Start him MNF vs NE.
+- **GB vs MIA (Sun 12/20):** GB's final report lists 3 questionable (Skyy
+  Moore, Banks, Hadden) and 4 out (Cisse, Brooks, Brinson, Oliver).
+  **Jacobs is not in the questionable group** (a Packers.com summary says
+  he'll play). DraftKings had listed finger/quad as TBD. **MIA: Ollie Gordon
+  questionable** (ankle); Malik Willis also Q.
+- **SEA @ PHI (Sat):** mid-40s, about 7 mph wind, 19% rain. No weather
+  concern for Barkley.
+- **CHI @ BUF:** sources conflict on Saturday vs Sunday; confirm the kickoff
+  in the app.
+- The SF-LAC TNF result wasn't found; none of our players are known to be in
+  it.
+
 ### Update 2026-12-18 (Friday — Week 15 Saturday-game finals)
 - **Mahomes: FULL practice Thursday** (hamstring/knee listed). CBS: "would
   need a setback Friday or Saturday to be in real danger." Expect him to
