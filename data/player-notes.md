@@ -96,6 +96,17 @@
 - 4for4: Lamb and Pickens are locks; Flournoy a flex given byes and DAL's
   high implied total; Javonte Williams a must-start.
 
+### Update 2026-12-20 (Sunday — Saturday results)
+- **SEA 25, PHI 17.** **Barkley left in Q2 with ANOTHER stinger** (hit by
+  Nwosu) and did not return. Line: 11 carries, 37 yards; 2 catches, 19
+  yards (about 7.6 PPR). Joe Milton was carted off with an ankle injury. PHI
+  (4-10) is eliminated. That's 4+ stingers this season; treat Barkley as
+  unreliable for the rest of the fantasy playoffs.
+- **BUF 34, CHI 28.** **Shakir: 5 catches, 130 yards, 1 TD** (a 36-yard
+  screen TD; about 19 standard). BUF clinched the AFC East (12-2).
+- **Today: MIA @ GB, noon CT (1pm ET).** No live forecast found; the
+  historical norm is a high around 29°F. MNF: NE @ KC (Mahomes).
+
 ### Update 2026-12-19 (Saturday — Week 15 finals)
 - **Mahomes: FULL practice Friday too** (knee/hamstring listed). Reid says
   he's "doing fine" and "will be good." Start him MNF vs NE.
