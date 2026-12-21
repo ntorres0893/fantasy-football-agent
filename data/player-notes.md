@@ -96,6 +96,19 @@
 - 4for4: Lamb and Pickens are locks; Flournoy a flex given byes and DAL's
   high implied total; Javonte Williams a must-start.
 
+### Update 2026-12-21 (Monday — Week 15 Sunday results)
+- **GB 28, MIA 7.** **Love: 21-31, 215 yards, 2 pass TDs + 6 carries, 47
+  yards, 1 rush TD.** **Jacobs: 22 carries, 82 yards, 1 TD.** GB ran for 163
+  yards (season high). Golden's line wasn't found (one 13-yard catch noted;
+  Watson and Brooks caught the TDs).
+- **ATL 22, WAS 21.** **Bijan: 23 carries, 68 yards, and a LOST FUMBLE
+  returned for a TD.** **Pitts: 6 catches on 8 targets, 57 yards, 1 TD.**
+  Dalton threw for 309 yards and 3 TDs.
+- **Vikings DEF (SNF vs DET, per the AP preview):** result not found.
+- Marks and Metcalf Week 15 lines weren't found (search returned 2025-season
+  pages).
+- **MNF tonight: NE @ KC** (Mahomes; full practices all week).
+
 ### Update 2026-12-20 (Sunday — Saturday results)
 - **SEA 25, PHI 17.** **Barkley left in Q2 with ANOTHER stinger** (hit by
   Nwosu) and did not return. Line: 11 carries, 37 yards; 2 catches, 19
