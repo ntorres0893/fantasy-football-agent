@@ -96,6 +96,28 @@
 - 4for4: Lamb and Pickens are locks; Flournoy a flex given byes and DAL's
   high implied total; Javonte Williams a must-start.
 
+### Update 2026-12-22 (Tuesday — MNF result, Week 16 holiday schedule)
+- **MNF: NE 23, KC 20.** DeVito hit Hunter Henry for the winning TD with 8
+  seconds left (KC was an 11.5-point favorite). **Mahomes: 13-27, 109
+  yards, 0 TD; 3 carries, 21 yards** (about 6.5 in ESPN standard). Hamstring
+  limits were possible. KC is 9-5.
+- **WEEK 16 HOLIDAY SCHEDULE (players lock early):**
+  - **Thu 12/24 (Christmas Eve), 8:15pm: HOU @ PHI** (Marks, Barkley)
+  - **Fri 12/25 (Christmas), 1pm: GB @ CHI** (Golden, Love, Jacobs)
+  - **Fri 12/25, 4:30pm: BUF @ DEN** (Shakir)
+  - Fri 12/25, 8:15pm: LAR @ SEA
+  - **Sat 12/26:** CIN @ IND 4:30pm; **WAS @ MIN 8pm** (Vikings DEF)
+  - **Sun 12/27:** TB @ ATL (Bijan, Pitts); CAR @ PIT (Metcalf)
+  - Mon 12/28: NYG @ DET
+- **Week 16 waiver consensus (semifinals):**
+  - QB: Anthony Richardson, Herbert (vs MIA), Mayfield
+  - RB: Justice Hill (BAL vs CLE), Emanuel Wilson (SEA, if Charbonnet
+    sits), Samaje Perine, Raheim Sanders (Judkins concussion), Brian
+    Robinson Jr. (ATL)
+  - WR: Harrison Wallace III (ARI; NFL.com's #1), Elic Ayomanor (TEN)
+  - TE: Tommy Tremble (CAR), Gunnar Helm
+- The Vikings DEF Week 15 (SNF vs DET) result still wasn't found.
+
 ### Update 2026-12-21 (Monday — Week 15 Sunday results)
 - **GB 28, MIA 7.** **Love: 21-31, 215 yards, 2 pass TDs + 6 carries, 47
   yards, 1 rush TD.** **Jacobs: 22 carries, 82 yards, 1 TD.** GB ran for 163
