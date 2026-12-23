@@ -96,6 +96,22 @@
 - 4for4: Lamb and Pickens are locks; Flournoy a flex given byes and DAL's
   high implied total; Javonte Williams a must-start.
 
+### Update 2026-12-23 (Wednesday — Christmas-week injury reports)
+- **HOU @ PHI (Thu 12/24, 8:15pm):**
+  - **Barkley: DNP (neck/stinger).** SI says PHI may shut him down for the
+    year. Joe Milton is OUT (high ankle sprain), so **Tanner McKee likely
+    starts.** Shipley and Jalen Carter were DNP too.
+  - **Marks** is HOU's lead back (496 yards on the season per one preview).
+- **GB @ CHI (Fri 12/25, 1pm):**
+  - **🚨 Jacobs is listed QUESTIONABLE (illness + finger)** per SI and
+    DraftKings (TBD).
+  - Watson was limited (quad); Cisse missed practice (ankle).
+  - **CHI:** Kyler Gordon expected OUT (hamstring); Elijah Hicks doubtful.
+    That's a softer CHI secondary for Golden and Love.
+- **BUF @ DEN (Fri 12/25, 4:30pm):** Shakir isn't on BUF's injury list.
+  DEN: Singleton, McGlinchey and Cooper are Q. BUF is a 3.5-point favorite.
+- No 2026 Christmas forecast was found for Chicago.
+
 ### Update 2026-12-22 (Tuesday — MNF result, Week 16 holiday schedule)
 - **MNF: NE 23, KC 20.** DeVito hit Hunter Henry for the winning TD with 8
   seconds left (KC was an 11.5-point favorite). **Mahomes: 13-27, 109
