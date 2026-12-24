@@ -96,6 +96,20 @@
 - 4for4: Lamb and Pickens are locks; Flournoy a flex given byes and DAL's
   high implied total; Javonte Williams a must-start.
 
+### Update 2026-12-24 (Thursday — Christmas Eve)
+- **🚨 BARKLEY: SEASON OVER.** PHI placed him on IR (Schefter) after a
+  series of stingers. Milton and Young went on IR too. Shipley is also OUT
+  tonight. **Drop Barkley in Chatt** if the roster spot helps.
+- **HOU @ PHI tonight, 8:15pm.** HOU ruled out G Ed Ingram, To'oTo'o and
+  Togiai. **Marks's final status wasn't confirmed** (one preview: "unclear
+  whether Marks or Jordan will do too much"). Inactives come out about
+  6:45pm.
+- **Jacobs (finger/illness): LIMITED Tue and Wed.** He said "I feel good...
+  yesterday was probably the first day" feeling better. Trending toward
+  playing on Christmas at 1pm. The final designation comes out Thursday.
+- **Christmas in Chicago:** a high of about 36°F, sun turning to clouds. No
+  wind or snow flagged.
+
 ### Update 2026-12-23 (Wednesday — Christmas-week injury reports)
 - **HOU @ PHI (Thu 12/24, 8:15pm):**
   - **Barkley: DNP (neck/stinger).** SI says PHI may shut him down for the
