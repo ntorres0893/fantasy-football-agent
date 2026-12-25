@@ -96,6 +96,17 @@
 - 4for4: Lamb and Pickens are locks; Flournoy a flex given byes and DAL's
   high implied total; Javonte Williams a must-start.
 
+### Update 2026-12-25 (Friday — Christmas)
+- **Christmas Eve: HOU 17, PHI 13** in rain. Stroud hit Harrison Jr. for the
+  winning 29-yard TD with 46 seconds left. **Marks: 17 carries, 68 yards; 2
+  catches, 11 yards** (about 9.9 PPR). He left before halftime with an
+  **ankle issue** but returned; watch it for Week 17. Emari Demercado also
+  played well.
+- **Jacobs: NO injury designation** for Christmas @ CHI (Schefter: "good to
+  go"). He was limited all week (finger/illness). Watson also cleared.
+- **Shakir:** not on BUF's injury list for Christmas @ DEN. DEN has an
+  illness going through its locker room.
+
 ### Update 2026-12-24 (Thursday — Christmas Eve)
 - **🚨 BARKLEY: SEASON OVER.** PHI placed him on IR (Schefter) after a
   series of stingers. Milton and Young went on IR too. Shipley is also OUT
