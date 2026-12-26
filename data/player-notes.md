@@ -96,6 +96,22 @@
 - 4for4: Lamb and Pickens are locks; Flournoy a flex given byes and DAL's
   high implied total; Javonte Williams a must-start.
 
+### Update 2026-12-26 (Saturday — Christmas results)
+- **CHI 21, GB 19** (the Bears stopped a late 2-point try and recovered the
+  onside kick; CHI clinched a playoff spot at 12-3).
+  - **Love: 270 passing yards, 2 TD, 2 INT.**
+  - **Jacobs: just 29 rushing yards at 1.8 per carry.**
+  - **Savion Williams: 105 yards and a TD** (his first career 100-yard
+    game).
+  - Golden's line was not found.
+  - GB is 8-7, an extreme playoff long shot.
+- **BUF 24, DEN 20.** **Shakir: 7 catches on 10 targets (season high), 103
+  yards, 1 TD** (a 7-yard TD to tie it in Q4). His second straight 100-yard
+  game.
+- **Tonight: WAS @ MIN, 8pm** (Vikings DEF). The MIN defense is shorthanded:
+  Van Noy (hamstring) DNP and CB James Pierre (concussion) unlikely. WAS:
+  Burks is a long shot, Cosmi DNP, Daniels on the report.
+
 ### Update 2026-12-25 (Friday — Christmas)
 - **Christmas Eve: HOU 17, PHI 13** in rain. Stroud hit Harrison Jr. for the
   winning 29-yard TD with 46 seconds left. **Marks: 17 carries, 68 yards; 2
