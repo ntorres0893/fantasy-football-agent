@@ -96,6 +96,19 @@
 - 4for4: Lamb and Pickens are locks; Flournoy a flex given byes and DAL's
   high implied total; Javonte Williams a must-start.
 
+### Update 2026-12-27 (Sunday — Week 16 Sunday)
+- **🚨 BIJAN ROBINSON: OUT (knee)** vs TB. The MRI showed no structural
+  damage ("day-to-day"). **Drake London is also OUT (concussion).** **Pitts
+  is off the injury report** (foot) and should see more targets. **Brian
+  Robinson Jr.** is the likely ATL lead back.
+- **WAS 17, MIN 10 (Sat).** WAS scored 17 unanswered and picked off Cousins
+  in the red zone late. Yardage was nearly even (336-335); the two
+  takeaways decided it. **The Vikings DEF allowed 17**, a modest fantasy
+  score.
+- **PIT vs CAR:** Rudolph (hamstring) was DNP Wednesday; **Will Howard looks
+  set for his first start.** Metcalf downgrade. Freiermuth and Boswell are Q.
+- Chase Brown (CIN) is Q; Bucky Irving (TB) is OUT.
+
 ### Update 2026-12-26 (Saturday — Christmas results)
 - **CHI 21, GB 19** (the Bears stopped a late 2-point try and recovered the
   onside kick; CHI clinched a playoff spot at 12-3).
