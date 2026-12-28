@@ -96,6 +96,24 @@
 - 4for4: Lamb and Pickens are locks; Flournoy a flex given byes and DAL's
   high implied total; Javonte Williams a must-start.
 
+### Update 2026-12-28 (Monday — Week 16 Sunday results, Week 17 schedule)
+- **TB 26, ATL 9.** ATL managed only 199 total yards. Full lines for Pitts
+  and Brian Robinson Jr. weren't found (play-by-play shows small gains).
+  Expect a low Pitts score. Bijan's Week 17 status is unknown (knee,
+  day-to-day; ATL plays WAS).
+- **CAR 16, PIT 6.** **Will Howard threw 4 INTs (10-26, 116 yards) and was
+  benched for rookie Drew Allar.** **Metcalf: 4 catches on 11 targets, 47
+  yards** (about 8.7 PPR). He slipped on one INT and blamed the play-calling
+  afterward. PIT's QB situation is a mess for Week 17.
+- **Week 17 schedule (fantasy finals in most leagues):**
+  - **Thu 12/31:** BAL @ CIN, 8:15pm
+  - **Sat 1/2:** WAS @ JAX 4:30pm; **KC @ LAC 8pm (Mahomes)**
+  - **Sun 1/3:** PIT @ TEN, SEA @ CAR, LAR @ TB (1pm); PHI @ SF 4:25pm;
+    DEN @ NE (SNF). ATL vs WAS (Bijan, Pitts).
+  - **MON 1/4: HOU @ GB, 8:15pm** (Marks, Golden in Chatt; Love, Jacobs in
+    Yahoo)
+- Justice Hill's Week 16 line wasn't found.
+
 ### Update 2026-12-27 (Sunday — Week 16 Sunday)
 - **🚨 BIJAN ROBINSON: OUT (knee)** vs TB. The MRI showed no structural
   damage ("day-to-day"). **Drake London is also OUT (concussion).** **Pitts
