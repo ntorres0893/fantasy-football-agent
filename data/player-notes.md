@@ -96,6 +96,21 @@
 - 4for4: Lamb and Pickens are locks; Flournoy a flex given byes and DAL's
   high implied total; Javonte Williams a must-start.
 
+### Update 2026-12-29 (Tuesday — Championship-week waivers)
+- **PIT names rookie Drew Allar its Week 17 starter @ TEN** (his first start;
+  PIT's 4th starting QB this season). Metcalf remains a risky final-week
+  start.
+- **CeeDee Lamb (DAL): concussion protocol**, so **Flournoy** is a
+  WR3/FLEX upgrade if rostered (both leagues).
+- **Week 17 waiver consensus:**
+  - Justice Hill (BAL), **Antonio Williams (WAS WR)**, Audric Estime (NO),
+    Marvin Harrison Jr. (HOU; MNF), Tank Bigsby (mixed opinions)
+  - Samaje Perine, Tyrone Tracy
+  - QB: Spencer Rattler; Anthony Richardson if you need a starter
+  - Rookie WRs Caleb Douglas and Ja'Kobi Lane
+- Week 17 runs Thu 12/31 through Mon 1/4. Submit claims early.
+- The NYG @ DET MNF result wasn't found; no rostered players are known in it.
+
 ### Update 2026-12-28 (Monday — Week 16 Sunday results, Week 17 schedule)
 - **TB 26, ATL 9.** ATL managed only 199 total yards. Full lines for Pitts
   and Brian Robinson Jr. weren't found (play-by-play shows small gains).
