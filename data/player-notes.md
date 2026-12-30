@@ -96,6 +96,18 @@
 - 4for4: Lamb and Pickens are locks; Flournoy a flex given byes and DAL's
   high implied total; Javonte Williams a must-start.
 
+### Update 2026-12-30 (Wednesday — Week 17 early)
+- **CORRECTION: ATL plays the SAINTS in Week 17**, not WAS (that was Week
+  15). This affects Bijan, Pitts and Brian Robinson Jr.
+- **Bijan (knee): day-to-day, no practice yet.** FantasyPros model: **43%**
+  to play. Stefanski promised a "better update" Wednesday. ATL is
+  eliminated, so they may be cautious. **Brian Robinson Jr.** starts if he
+  sits.
+- **Mahomes: FULL practice Tuesday** (knee/hamstring listed). He plays Sat
+  @ LAC.
+- **Shakir: BUF @ MIA** in Week 17 (a soft matchup).
+- No Week 17 injury news found for Jacobs, Golden or Marks.
+
 ### Update 2026-12-29 (Tuesday — Championship-week waivers)
 - **PIT names rookie Drew Allar its Week 17 starter @ TEN** (his first start;
   PIT's 4th starting QB this season). Metcalf remains a risky final-week
