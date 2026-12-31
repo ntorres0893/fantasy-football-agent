@@ -96,6 +96,18 @@
 - 4for4: Lamb and Pickens are locks; Flournoy a flex given byes and DAL's
   high implied total; Javonte Williams a must-start.
 
+### Update 2026-12-31 (Thursday — Week 17 Wednesday practice)
+- **✅ Bijan: FULL practice Wednesday.** He says he's "good" and "ready to
+  go." Stefanski says he's trending toward playing vs NO. The knee problem
+  was a bursa sac issue. (One NBC item said he wasn't seen at practice, but
+  that conflicts with the other reports; likely an error.)
+- **HOU @ GB (MNF 1/4):** HOU lists Tank Dell, Klein, To'oTo'o and Ingram as
+  Q; Togiai is OUT. GB: Zeitler is 50-50 and Cisse doubtful; Collin Oliver
+  was activated from IR. **One preview hinted at a new Jacobs injury, but
+  it's unverified.** Check Friday's report. No news on Golden, Love or
+  Marks.
+- TNF tonight: BAL @ CIN (none of our players).
+
 ### Update 2026-12-30 (Wednesday — Week 17 early)
 - **CORRECTION: ATL plays the SAINTS in Week 17**, not WAS (that was Week
   15). This affects Bijan, Pitts and Brian Robinson Jr.
