@@ -96,6 +96,17 @@
 - 4for4: Lamb and Pickens are locks; Flournoy a flex given byes and DAL's
   high implied total; Javonte Williams a must-start.
 
+### Update 2027-01-01 (Friday — Week 17 Thursday practice)
+- **🚨 Jacobs: DNP Thursday (quad).** One report says he looked
+  uncomfortable taking a rep; another blames illness. One analyst calls it a
+  maintenance day. **He plays MONDAY night**, so Yahoo needs a plan by
+  Sunday. GB's Cisse and Hadden were DNP; Zeitler limited.
+- **Bijan:** says he's "ready to go" and expects to play vs NO. ATL may not
+  commit for Week 18.
+- **Pitts: LIMITED Wednesday (foot).** No Sunday status yet. **London**
+  reportedly expected back vs NO; conflicting reports.
+- The TNF BAL @ CIN score wasn't indexed yet.
+
 ### Update 2026-12-31 (Thursday — Week 17 Wednesday practice)
 - **✅ Bijan: FULL practice Wednesday.** He says he's "good" and "ready to
   go." Stefanski says he's trending toward playing vs NO. The knee problem
