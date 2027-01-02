@@ -96,6 +96,19 @@
 - 4for4: Lamb and Pickens are locks; Flournoy a flex given byes and DAL's
   high implied total; Javonte Williams a must-start.
 
+### Update 2027-01-02 (Saturday — Week 17 final designations)
+- **🚨 Jacobs (quad): DNP Thursday AND Friday.** LaFleur: "some concern,"
+  status "to be determined." FantasyPros model: **36%**. He felt it after
+  lifting weights, not in the game. GB practices Saturday, and the final
+  designation comes Sunday. **Backups if he sits: Chris Brooks, MarShawn
+  Lloyd, Kaleb Johnson.**
+- **ATL final report:** **Bijan FULL all week, expected to play.** **London
+  cleared** (full Thu and Fri). **Pitts (foot): limited all week** per
+  ATL/NO reports (one outlet said full Friday). Likely questionable or no
+  tag; check.
+- **KC @ LAC tonight (8pm ET):** Xavier Worthy is OUT. Mahomes practiced
+  fully Tuesday; no late issue found. LAC: Henley and World out.
+
 ### Update 2027-01-01 (Friday — Week 17 Thursday practice)
 - **🚨 Jacobs: DNP Thursday (quad).** One report says he looked
   uncomfortable taking a rep; another blames illness. One analyst calls it a
